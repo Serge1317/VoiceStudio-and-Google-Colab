@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "mode": "standalone",
+  "ir": null,
+  "map": null,
+  "inputs": {
+    "graphSha256": "ddd5c0d368cd4e9f564106d3340ef3ed51721ba62d6372242e06f661c3d311f8",
+    "findingsSha256": "70572018331c30e59256f76718b3267f66d762cde59ff4b956a8739a66c03142"
+  },
+  "run": {
+    "locale": "en",
+    "openAnalysis": true,
+    "resume": {
+      "command": "node /home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs start /home/serge/Downloads/VoiceStudio-Colab-GPU-main --out /home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/analysis --locale en --baseline /home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/analysis/baseline.json --quality standard",
+      "shell": "POSIX sh"
+    },
+    "suppressed": [],
+    "exclude": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/target/**/*.java",
+      "**/target/**/*.kt",
+      "**/coverage/**",
+      "**/*.d.ts",
+      "**/venv/**",
+      "**/venv-*/**",
+      "**/.venv/**",
+      "**/site-packages/**",
+      "**/__pycache__/**",
+      "**/.pytest_cache/**",
+      "**/.git/**",
+      "**/_archive/**"
+    ],
+    "otherLanguages": [
+      {
+        "adapter": "py",
+        "files": 2
+      },
+      {
+        "adapter": "java",
+        "files": 1
+      },
+      {
+        "adapter": "go",
+        "files": 1
+      },
+      {
+        "adapter": "rust",
+        "files": 1
+      }
+    ],
+    "boundaries": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "03626e10-bca0-4bcd-860f-c33c4a5a6cf6",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
+  "output": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+  "specification": {
+    "sha256": "88d886d0c3505a6574b268a1c03661ecbe46e178cc905144da948784fe4d7ccc",
+    "bytes": 1302
+  },
+  "artifact": {
+    "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
+    "bytes": 1201350
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "VoiceStudio Colab GPU Architecture",
+    "locale": "en",
+    "output": "voicestudio-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "desktop", "type": "frontend", "label": "VoiceStudio Desktop", "sublabel": "debpalash/VoiceStudio" },
+    { "id": "tunnel", "type": "cloud", "label": "Cloudflare Tunnel", "sublabel": "trycloudflare.com proxy" },
+    { "id": "colab", "type": "backend", "label": "Google Colab T4 GPU", "sublabel": "Backend (:3900)" },
+    { "id": "scripts", "type": "external", "label": "Install Scripts", "sublabel": "install.sh & launchers" }
+  ],
+  "connections": [
+    { "id": "c1", "from": "desktop", "to": "tunnel", "label": "API Request", "variant": "emphasis" },
+    { "id": "c2", "from": "tunnel", "to": "colab", "label": "Proxy to localhost:3900" },
+    { "id": "c3", "from": "scripts", "to": "colab", "label": "Deploy Notebook" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Overview", "items": ["Connects the official VoiceStudio desktop app to free Google Colab T4 GPU."] },
+    { "dot": "emerald", "title": "Communication", "items": ["Cloudflare tunnels bridge local desktop to Colab backend securely."] }
+  ]
+}
