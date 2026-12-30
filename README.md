@@ -1,6 +1,7 @@
 <div align="center">
 
 # VoiceStudio on Colab: free GPU, full features
+# (THIS IS A FORK, ORIGINAL IS HERE: [VoiceStudio-Colab-GPU](https://github.com/NurMohammadDuari/VoiceStudio-Colab-GPU?utm_source=chatgpt.com))
 
 ### Run the open-source ElevenLabs alternative on a free Colab T4. Your PC only shows the UI.
 
