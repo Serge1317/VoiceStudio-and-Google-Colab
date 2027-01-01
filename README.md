@@ -187,8 +187,11 @@ a reset no longer means a 5 GB re-download.
 ---
 ## Tailscale instead of Cloudflare
 If a proxy or gateway between you and VoiceStudio answered HTTP 524 instead of the backend. 
-Try to use Tailscale. Load in the notebook this file: VoiceStudio-Colab-GPU-tailscale.ipynb (instead of VoiceStudio-Colab-GPU.ipynb), 
+Try to use Tailscale. Load in the notebook this file: `notebook/VoiceStudio-Colab-GPU-tailscale.ipynb` (instead of `notebook/VoiceStudio-Colab-GPU.ipynb`), 
 and follow the instructions in it.
+<tr>
+  <td width="50%"><img src="assets/screenshots/Tailscale.png" alt="Voice cloning screen"><br><sub><b>Architecture</b></sub></td>
+</tr>
 
 ---
 
