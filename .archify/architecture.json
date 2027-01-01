@@ -11,16 +11,19 @@
   "components": [
     { "id": "desktop", "type": "frontend", "label": "VoiceStudio Desktop", "sublabel": "debpalash/VoiceStudio" },
     { "id": "tunnel", "type": "cloud", "label": "Cloudflare Tunnel", "sublabel": "trycloudflare.com proxy" },
+    { "id": "tailscale", "type": "cloud", "label": "Tailscale Network", "sublabel": "Alternative secure mesh" },
     { "id": "colab", "type": "backend", "label": "Google Colab T4 GPU", "sublabel": "Backend (:3900)" },
     { "id": "scripts", "type": "external", "label": "Install Scripts", "sublabel": "install.sh & launchers" }
   ],
   "connections": [
     { "id": "c1", "from": "desktop", "to": "tunnel", "label": "API Request", "variant": "emphasis" },
+    { "id": "c1b", "from": "desktop", "to": "tailscale", "label": "HTTP 524 Workaround", "variant": "dashed" },
     { "id": "c2", "from": "tunnel", "to": "colab", "label": "Proxy to localhost:3900" },
+    { "id": "c2b", "from": "tailscale", "to": "colab", "label": "Direct Node Connection" },
     { "id": "c3", "from": "scripts", "to": "colab", "label": "Deploy Notebook" }
   ],
   "cards": [
     { "dot": "cyan", "title": "Overview", "items": ["Connects the official VoiceStudio desktop app to free Google Colab T4 GPU."] },
-    { "dot": "emerald", "title": "Communication", "items": ["Cloudflare tunnels bridge local desktop to Colab backend securely."] }
+    { "dot": "emerald", "title": "Communication", "items": ["Cloudflare quick tunnels bridge local desktop to Colab backend securely.", "Tailscale provided as alternative when HTTP 524 occurs."] }
   ]
 }

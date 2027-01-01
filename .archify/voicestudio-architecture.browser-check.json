@@ -6,11 +6,11 @@
   "status": "pass",
   "visualReview": "not-requested",
   "provenance": "current",
-  "deliveryReceiptId": "03626e10-bca0-4bcd-860f-c33c4a5a6cf6",
+  "deliveryReceiptId": "3b37b6d3-46ce-49db-8319-ea3ac297a8cd",
   "artifact": {
-    "path": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
-    "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
-    "bytes": 1201350
+    "path": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+    "sha256": "eba1b5b417c2747c99bb9a33a988517941b24050da2642fcf26a180486f264d2",
+    "bytes": 1212545
   },
   "state": {
     "detail": "read",
@@ -46,16 +46,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1376,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1346,
         "pageComposition": {
           "bodyPaddingPx": 12,
           "headerPx": 52,
           "diagramChromePx": 78,
-          "svgPx": 426,
+          "svgPx": 493,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -102,16 +102,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1536,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -158,16 +158,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1856,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -214,16 +214,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1920,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 68,
           "diagramChromePx": 94,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -323,16 +323,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1376,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1346,
         "pageComposition": {
           "bodyPaddingPx": 12,
           "headerPx": 52,
           "diagramChromePx": 78,
-          "svgPx": 426,
+          "svgPx": 493,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -379,16 +379,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1536,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -435,16 +435,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1856,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -491,16 +491,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1920,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 68,
           "diagramChromePx": 94,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -552,16 +552,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1376,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1346,
         "pageComposition": {
           "bodyPaddingPx": 12,
           "headerPx": 52,
           "diagramChromePx": 78,
-          "svgPx": 426,
+          "svgPx": 493,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -608,16 +608,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1536,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -664,16 +664,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1856,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 60,
           "diagramChromePx": 84,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,
@@ -720,16 +720,16 @@
         "primaryLabelCheckStatus": "checked",
         "ok": true,
         "readerWidth": 1920,
-        "diagramWidth": 1345.5,
+        "diagramWidth": 1360.5,
         "pageComposition": {
           "bodyPaddingPx": 64,
           "headerPx": 68,
           "diagramChromePx": 94,
-          "svgPx": 426,
+          "svgPx": 498,
           "cardsPx": 0,
-          "viewBoxHeight": 284
+          "viewBoxHeight": 332
         },
-        "viewBoxWidth": 897,
+        "viewBoxWidth": 907,
         "minimumProjectedNodeTextPx": 10,
         "minimumProjectedNonEdgeTextPx": 10.5,
         "minimumProjectedEdgeTextPx": 10,

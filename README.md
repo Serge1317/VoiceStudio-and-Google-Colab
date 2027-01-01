@@ -185,6 +185,12 @@ a reset no longer means a 5 GB re-download.
   which can never be your PC over a tunnel. Saving audio is unaffected.
 
 ---
+## Tailscale instead of Cloudflare
+If a proxy or gateway between you and VoiceStudio answered HTTP 524 instead of the backend. 
+Try to use Tailscale. Load in the notebook this file: VoiceStudio-Colab-GPU-tailscale.ipynb (instead of VoiceStudio-Colab-GPU.ipynb), 
+and follow the instructions in it.
+
+---
 
 ## Contributing
 

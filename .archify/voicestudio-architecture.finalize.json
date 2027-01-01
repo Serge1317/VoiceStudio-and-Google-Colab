@@ -5,16 +5,16 @@
   "status": "pass",
   "type": "architecture",
   "quality": "showcase",
-  "startedAt": "2026-12-28T19:19:41.825Z",
+  "startedAt": "2027-01-01T11:37:02.137Z",
   "specification": {
-    "path": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
-    "sha256": "88d886d0c3505a6574b268a1c03661ecbe46e178cc905144da948784fe4d7ccc",
-    "bytes": 1302
+    "path": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
+    "sha256": "660e296c4872188b262e7110499251c3f65884a7246ab0129a86ac804235f004",
+    "bytes": 1684
   },
   "artifact": {
-    "path": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
-    "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
-    "bytes": 1201350
+    "path": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+    "sha256": "eba1b5b417c2747c99bb9a33a988517941b24050da2642fcf26a180486f264d2",
+    "bytes": 1212545
   },
   "stages": {
     "validate": {
@@ -24,15 +24,13 @@
       "execution": "embedded-in-deliver",
       "command": [
         "/home/serge/.nvm/versions/node/v24.19.0/bin/node",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "architecture",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "--quality",
         "showcase",
-        "--repo-root",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main",
         "--json"
       ],
       "receipt": {
@@ -40,8 +38,8 @@
         "ok": true,
         "command": "validate",
         "specification": {
-          "sha256": "88d886d0c3505a6574b268a1c03661ecbe46e178cc905144da948784fe4d7ccc",
-          "bytes": 1302
+          "sha256": "660e296c4872188b262e7110499251c3f65884a7246ab0129a86ac804235f004",
+          "bytes": 1684
         },
         "validation": {
           "checksPassed": 9,
@@ -56,35 +54,33 @@
     "deliver": {
       "status": "pass",
       "exitCode": 0,
-      "durationMs": 2046,
+      "durationMs": 2281,
       "command": [
         "/home/serge/.nvm/versions/node/v24.19.0/bin/node",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "architecture",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "--quality",
         "showcase",
-        "--repo-root",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main",
         "--json"
       ],
       "receipt": {
         "schemaVersion": 1,
-        "receiptId": "03626e10-bca0-4bcd-860f-c33c4a5a6cf6",
+        "receiptId": "3b37b6d3-46ce-49db-8319-ea3ac297a8cd",
         "ok": true,
         "command": "deliver",
         "type": "architecture",
-        "input": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
-        "output": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "input": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
+        "output": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "specification": {
-          "sha256": "88d886d0c3505a6574b268a1c03661ecbe46e178cc905144da948784fe4d7ccc",
-          "bytes": 1302
+          "sha256": "660e296c4872188b262e7110499251c3f65884a7246ab0129a86ac804235f004",
+          "bytes": 1684
         },
         "artifact": {
-          "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
-          "bytes": 1201350
+          "sha256": "eba1b5b417c2747c99bb9a33a988517941b24050da2642fcf26a180486f264d2",
+          "bytes": 1212545
         },
         "validation": {
           "checksPassed": 9,
@@ -93,6 +89,11 @@
           "compositionStatus": "pass",
           "errors": 0,
           "warnings": 0
+        },
+        "updateNotice": {
+          "embedded": true,
+          "installedVersion": "3.4.0",
+          "availableVersion": "3.5.0"
         },
         "update": {
           "status": "unavailable",
@@ -110,20 +111,20 @@
     "check": {
       "status": "pass",
       "exitCode": 0,
-      "durationMs": 883,
+      "durationMs": 620,
       "command": [
         "/home/serge/.nvm/versions/node/v24.19.0/bin/node",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
         "check",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "file": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "artifact": {
-          "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
-          "bytes": 1201350
+          "sha256": "eba1b5b417c2747c99bb9a33a988517941b24050da2642fcf26a180486f264d2",
+          "bytes": 1212545
         },
         "checks": [
           {
@@ -190,16 +191,16 @@
             "containerBorderRuns": 0,
             "labelRouteClearanceIssues": 0,
             "labelCanvasOverflowIssues": 0,
-            "minLabelRouteClearance": 47.7,
+            "minLabelRouteClearance": 28,
             "desktopReadabilityIssues": 0,
             "viewportHeightIssues": 0,
             "minProjectedNodeTextPx": 10,
-            "maxBends": 0,
+            "maxBends": 2,
             "routesOverSuggestedBends": 0,
             "maxStretch": 1,
             "routesOverSuggestedStretch": 0,
-            "minSegmentPx": 48,
-            "minInteriorSegmentPx": null,
+            "minSegmentPx": 74.2,
+            "minInteriorSegmentPx": 145,
             "shortSegmentCount": 0,
             "shortEndpointSegmentCount": 0,
             "shortInteriorSegmentCount": 0,
@@ -217,11 +218,11 @@
           },
           "leadingSpace": {
             "measured": true,
-            "emptyTopPx": 48,
-            "emptyTopRatio": 0.169,
-            "occupiedTop": 48,
+            "emptyTopPx": 47,
+            "emptyTopRatio": 0.142,
+            "occupiedTop": 47,
             "viewBoxTop": 0,
-            "canvasHeight": 284,
+            "canvasHeight": 332,
             "typicalNodeHeight": 60,
             "reviewSuggested": false
           },
@@ -246,23 +247,23 @@
             },
             "minimumSourceTextPx": 10,
             "minimumProjectedTextPx": 10,
-            "semanticTextCount": 11
+            "semanticTextCount": 15
           },
           "issues": []
         },
         "provenance": "current",
-        "deliveryReceiptId": "03626e10-bca0-4bcd-860f-c33c4a5a6cf6"
+        "deliveryReceiptId": "3b37b6d3-46ce-49db-8319-ea3ac297a8cd"
       }
     },
     "browser-check": {
       "status": "pass",
       "exitCode": 0,
-      "durationMs": 7943,
+      "durationMs": 5921,
       "command": [
         "/home/serge/.nvm/versions/node/v24.19.0/bin/node",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
         "browser-check",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+        "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
         "--json",
         "--require-provenance"
       ],
@@ -275,11 +276,11 @@
         "status": "pass",
         "visualReview": "not-requested",
         "provenance": "current",
-        "deliveryReceiptId": "03626e10-bca0-4bcd-860f-c33c4a5a6cf6",
+        "deliveryReceiptId": "3b37b6d3-46ce-49db-8319-ea3ac297a8cd",
         "artifact": {
-          "path": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
-          "sha256": "62b85a855ae9cb6356144037f69b63ae270fab0ed8feb0f680cfc277b52c655f",
-          "bytes": 1201350
+          "path": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.html",
+          "sha256": "eba1b5b417c2747c99bb9a33a988517941b24050da2642fcf26a180486f264d2",
+          "bytes": 1212545
         },
         "state": {
           "detail": "read",
@@ -315,16 +316,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1376,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1346,
               "pageComposition": {
                 "bodyPaddingPx": 12,
                 "headerPx": 52,
                 "diagramChromePx": 78,
-                "svgPx": 426,
+                "svgPx": 493,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -371,16 +372,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1536,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -427,16 +428,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1856,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -483,16 +484,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1920,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 68,
                 "diagramChromePx": 94,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -592,16 +593,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1376,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1346,
               "pageComposition": {
                 "bodyPaddingPx": 12,
                 "headerPx": 52,
                 "diagramChromePx": 78,
-                "svgPx": 426,
+                "svgPx": 493,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -648,16 +649,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1536,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -704,16 +705,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1856,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -760,16 +761,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1920,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 68,
                 "diagramChromePx": 94,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -821,16 +822,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1376,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1346,
               "pageComposition": {
                 "bodyPaddingPx": 12,
                 "headerPx": 52,
                 "diagramChromePx": 78,
-                "svgPx": 426,
+                "svgPx": 493,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -877,16 +878,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1536,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -933,16 +934,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1856,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 60,
                 "diagramChromePx": 84,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -989,16 +990,16 @@
               "primaryLabelCheckStatus": "checked",
               "ok": true,
               "readerWidth": 1920,
-              "diagramWidth": 1345.5,
+              "diagramWidth": 1360.5,
               "pageComposition": {
                 "bodyPaddingPx": 64,
                 "headerPx": 68,
                 "diagramChromePx": 94,
-                "svgPx": 426,
+                "svgPx": 498,
                 "cardsPx": 0,
-                "viewBoxHeight": 284
+                "viewBoxHeight": 332
               },
-              "viewBoxWidth": 897,
+              "viewBoxWidth": 907,
               "minimumProjectedNodeTextPx": 10,
               "minimumProjectedNonEdgeTextPx": 10.5,
               "minimumProjectedEdgeTextPx": 10,
@@ -1044,47 +1045,24 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.finalize.json",
-    "summaryReceipt": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.finalize-summary.json",
-    "browserCheckReceipt": "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.browser-check.json"
+    "receipt": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.finalize.json",
+    "summaryReceipt": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.finalize-summary.json",
+    "browserCheckReceipt": "/home/serge/D/VSCode_projects/VoiceStudio-Colab-GPU-main/.archify/voicestudio-architecture.browser-check.json"
   },
   "visualReview": "not-requested",
-  "repositoryReferences": {
-    "status": "not-declared",
-    "count": 0,
-    "guidance": "For a repository diagram, pin meta.repository and cite the source ranges on its primary elements, then rerun finalize."
-  },
-  "codeAnalysisOffer": {
-    "action": "offer-code-analysis",
-    "reason": "Archify’s built-in Architecture Diagnosis adds component findings, a radial star map, and a rotatable 3D view of repository dependencies.",
-    "instruction": "Use the referenced pitch once per repository and wait for consent before starting.",
-    "dependencies": "installed",
-    "diagramButton": false,
-    "quality": "showcase",
-    "start": {
-      "argv": [
-        "/home/serge/.nvm/versions/node/v24.19.0/bin/node",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.agents/skills/archify/bin/archify.mjs",
-        "start",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main",
-        "--ir",
-        "/home/serge/Downloads/VoiceStudio-Colab-GPU-main/.archify/architecture.json",
-        "--quality",
-        "showcase"
-      ]
-    },
-    "reference": "references/delivery-contract.md#architecture-diagnosis-offer"
-  },
-  "finishedAt": "2026-12-28T19:19:53.555Z",
-  "durationMs": 11729,
+  "finishedAt": "2027-01-01T11:37:11.502Z",
+  "durationMs": 9364,
   "update": {
-    "status": "current",
+    "status": "update_available",
     "installedVersion": "3.4.0",
-    "availableVersion": "3.4.0",
-    "releaseNotes": null,
-    "checkedAt": "2026-12-28T19:19:00.490Z",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2027-01-01T11:36:53.067Z",
     "source": "cache",
-    "noticeRequired": false,
-    "noticeText": null
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2027-01-01T11:36:53.067Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
   }
 }
